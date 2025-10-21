@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reserva - Hotel Vasilisco</title>
+</head>
+<body style="background-color: #f0f8ff; font-family: Arial, sans-serif;">
+
+  <h1>Haga su reserva</h1>
+
+  <form action="procesareserva.php" method="get">
+    
+    <!-- Datos personales -->
+    <fieldset>
+      <legend>Datos Personales</legend>
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" maxlength="100" required autofocus>
+      <br><br>
+
+      <label for="apellidos">Apellidos:</label>
+      <input type="text" id="apellidos" name="apellidos" maxlength="100" required>
+      <br><br>
+
+      <label for="dni">DNI:</label>
+      <input type="text" id="dni" name="dni" maxlength="10" placeholder="DNI con letra" required>
+    </fieldset>
+
+    <br>
+
+    <!-- Datos de estancia -->
+    <fieldset>
+      <legend>Datos de su estancia</legend>
+
+      <p><strong>Tipo de habitación:</strong></p>
+      <label><input type="radio" name="Habitacion" value="Individual" required> Individual</label><br>
+      <label><input type="radio" name="Habitacion" value="Doble"> Doble</label><br>
+      <label><input type="radio" name="Habitacion" value="Triple"> Triple</label>
+      <br><br>
+
+      <label for="personas">Número de personas:</label>
+      <select id="personas" name="personas">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+      </select>
+      <br><br>
+
+      <label for="mascotas">
+        <input type="checkbox" id="mascotas" name="mascotas" value="sí">
+        Llevo mascotas
+      </label>
+      <br><br>
+
+      <label for="fecha">Fecha de llegada:</label>
+      <input type="date" id="fecha" name="fecha">
+      <br><br>
+
+      <label for="hora">Hora de llegada:</label>
+      <input type="time" id="hora" name="hora">
+    </fieldset>
+
+    <br>
+
+    <!-- Botones -->
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Reiniciar">
+
+  </form>
+
+  <br>
+  <a href="index.html">Volver</a>
+
+</body>
+</html>
